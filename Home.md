@@ -27,5 +27,10 @@ El interprete es una estructura que busca representar una gramatica en forma de 
 ### d.4 Linked List
 Las linked list son un tipo de estructura dinamica para almacenar objetos, en este caso C! hace uso de dos linked list una representa el Scope, que trabaja como una linked list de nodos bidirecional y otra es Llist, la cual opera como una lista FIFO unidireccional. Scope es bidirecional para permitir cambios rapido entre scope durante los algoritmos de busqueda. Mientras Llist es LIFO ya que se espera que cuando se declare una variable esta sea utilizada en un corto periodo de tiempo. Dentro de los Scopes se almacenan Llist como si de nodos se tratasen y dentro de Llist se almacenan nodos con los metadatos de las variables declaradas.
 
-## e. Algoritmos desarollados
-### e.1
+## e. Algoritmos desarrollados
+### e.1 Offsets en punteros
+Este algoritmo consiste en un proceso algebraico en el cual por medio de operaciones matemáticas simples (sumas, restas y multiplicaciones) se puede obtener la cantidad de espacio que requiere un puntero. En C! este se encuentra en Memory Controller para calcular el espacio que tiene y requiere cada cada scope. 
+### e.2 Búsqueda secuencial
+### e.3 Conversión a JSON
+
+## f. 
